@@ -6,7 +6,7 @@ function Navbar() {
       <div className="px-6 h-16 flex items-center justify-between max-w-7xl mx-auto">
         <div className="flex items-center gap-2.5">
           <span className="w-1.5 h-6 bg-red-600 rounded-sm"></span>
-          <div className=" text-slate-100 font-bold transition-colors tracking-wider">
+          <div className=" text-slate-300 font-bold transition-colors tracking-wider">
             DAILY CHRONICLE
           </div>
         </div>
